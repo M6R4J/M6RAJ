@@ -1,6 +1,10 @@
 
-after 5 years, everything is chaneged!
-#even ME...
+After 5 Years,
 
-still Debuging Life from Bug's
-nothing left
+Everything Is Chaneged!
+
+Even ME...
+
+Still Debuging Life From Bug's
+
+Nothing Left
